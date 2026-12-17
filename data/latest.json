@@ -1,0 +1,475 @@
+{
+  "generated_at": "2026-12-17T19:13:15.718394+09:00",
+  "date_str": "2026-12-17",
+  "display_date": "2026년 12월 17일 (목)",
+  "updated_time": "19:13 KST",
+  "max_age_hours": 24,
+  "stats": {
+    "feeds_total": 18,
+    "feeds_ok": 18,
+    "raw_entries": 1322,
+    "skipped_history": 0,
+    "skipped_old": 21,
+    "selected_total": 15,
+    "by_category": {
+      "construction": 5,
+      "tech": 5,
+      "economy": 5
+    }
+  },
+  "feed_stats": [
+    {
+      "name": "매일경제 기업·경영",
+      "count": 50,
+      "status": "ok",
+      "error": null
+    },
+    {
+      "name": "매일경제 헤드라인",
+      "count": 50,
+      "status": "ok",
+      "error": null
+    },
+    {
+      "name": "매일경제 경제",
+      "count": 50,
+      "status": "ok",
+      "error": null
+    },
+    {
+      "name": "연합뉴스 증권/마켓",
+      "count": 120,
+      "status": "ok",
+      "error": null
+    },
+    {
+      "name": "매일경제 부동산",
+      "count": 50,
+      "status": "ok",
+      "error": null
+    },
+    {
+      "name": "연합뉴스 산업",
+      "count": 120,
+      "status": "ok",
+      "error": null
+    },
+    {
+      "name": "연합뉴스 경제",
+      "count": 120,
+      "status": "ok",
+      "error": null
+    },
+    {
+      "name": "조선일보 경제",
+      "count": 100,
+      "status": "ok",
+      "error": null
+    },
+    {
+      "name": "전자신문 속보",
+      "count": 30,
+      "status": "ok",
+      "error": null
+    },
+    {
+      "name": "SBS 경제",
+      "count": 29,
+      "status": "ok",
+      "error": null
+    },
+    {
+      "name": "동아일보 경제",
+      "count": 50,
+      "status": "ok",
+      "error": null
+    },
+    {
+      "name": "전자신문 인기기사",
+      "count": 30,
+      "status": "ok",
+      "error": null
+    },
+    {
+      "name": "Google 뉴스 (건설 #1)",
+      "count": 100,
+      "status": "ok",
+      "error": null
+    },
+    {
+      "name": "Google 뉴스 (건설 #2)",
+      "count": 100,
+      "status": "ok",
+      "error": null
+    },
+    {
+      "name": "Google 뉴스 (기술 #2)",
+      "count": 61,
+      "status": "ok",
+      "error": null
+    },
+    {
+      "name": "Google 뉴스 (기술 #1)",
+      "count": 100,
+      "status": "ok",
+      "error": null
+    },
+    {
+      "name": "Google 뉴스 (경제 #2)",
+      "count": 62,
+      "status": "ok",
+      "error": null
+    },
+    {
+      "name": "Google 뉴스 (경제 #1)",
+      "count": 100,
+      "status": "ok",
+      "error": null
+    }
+  ],
+  "categories": {
+    "construction": {
+      "key": "construction",
+      "name": "건설",
+      "badge_label": "건설 · 부동산",
+      "description": "부동산 시장, 건설사 실적·수주, 스마트건설 및 인프라 동향",
+      "keywords": [
+        "부동산",
+        "건설사",
+        "수주",
+        "스마트건설",
+        "인프라"
+      ],
+      "articles": [
+        {
+          "rank": 1,
+          "title": "GS건설, 1조2088억원 규모 방배13구역 재건축 공사 수주",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1TRUhNVGNBM0pwTDF1QU1ySmtMaFVpRDNPU3FMTVNMN2V2UExsZDVVcmpudU1hV0w5eGRGUVdYTkxCZEdlbkdnZUZ2QnBFWE9qUm5BWGJRVDJaN2x4X29tZUE3SXZsSnVDNmFTVk9PdmR1a2R4OFJHRldDWQ?oc=5",
+          "source": "디지털투데이",
+          "category": "construction",
+          "category_name": "건설",
+          "published_at": "2026-12-17T14:02:01+09:00",
+          "published_display": "2026-12-17 14:02",
+          "matched_keywords": [
+            "부동산",
+            "건설사",
+            "수주"
+          ],
+          "importance_score": 83.8,
+          "cluster_count": 5,
+          "summary_lines": [
+            "디지털투데이 보도에 따르면 GS건설, 1조2088억원 규모 방배13구역 재건축 공사 수주 소식이 전해졌다.",
+            "'부동산·건설사·수주' 키워드와 직결된 최신 건설 동향으로 원문에서 세부 수치와 배경을 확인할 수 있다."
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "익산시, '건설수주 활성화 평가' 전북도 우수기관 선정",
+          "link": "https://www.yna.co.kr/view/AKR20261217123100055",
+          "source": "연합뉴스",
+          "category": "construction",
+          "category_name": "건설",
+          "published_at": "2026-12-17T14:37:34+09:00",
+          "published_display": "2026-12-17 14:37",
+          "matched_keywords": [
+            "수주"
+          ],
+          "importance_score": 81.4,
+          "cluster_count": 5,
+          "summary_lines": [
+            "연합뉴스 보도에 따르면 익산시, '건설수주 활성화 평가' 전북도 우수기관 선정 소식이 전해졌다.",
+            "'수주' 키워드와 직결된 최신 건설 동향으로 원문에서 세부 수치와 배경을 확인할 수 있다."
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "서울 아파트 매매가격 평균 0.10%↓…3주 연속 하락·낙폭 확대(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261217092651003",
+          "source": "연합뉴스",
+          "category": "construction",
+          "category_name": "건설",
+          "published_at": "2026-12-17T15:49:54+09:00",
+          "published_display": "2026-12-17 15:49",
+          "matched_keywords": [
+            "부동산"
+          ],
+          "importance_score": 81.2,
+          "cluster_count": 3,
+          "summary_lines": [
+            "연합뉴스 보도에 따르면 서울 아파트 매매가격 평균 0.10%↓…3주 연속 하락·낙폭 확대(종합) 소식이 전해졌다.",
+            "'부동산' 키워드와 직결된 최신 건설 동향으로 원문에서 세부 수치와 배경을 확인할 수 있다."
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "LH 공공재건축 첫 사업인가 … 광진 중곡아파트 348가구로",
+          "link": "https://www.mk.co.kr/news/society/12236831",
+          "source": "매일경제",
+          "category": "construction",
+          "category_name": "건설",
+          "published_at": "2026-12-17T16:59:46+09:00",
+          "published_display": "2026-12-17 16:59",
+          "matched_keywords": [
+            "부동산"
+          ],
+          "importance_score": 78.3,
+          "cluster_count": 18,
+          "summary_lines": [
+            "한국토지주택공사(LH)가 추진하는 공공재건축 사업에서 첫 사업시행계획인가 사례가 나왔다.",
+            "2021년 공공재건축 선도사업 후보지가 선정된 지 5년 만이다."
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "금천구 럭키남서울아파트 49.75㎡ 5억 8천만원 거래… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12236340",
+          "source": "매일경제",
+          "category": "construction",
+          "category_name": "건설",
+          "published_at": "2026-12-17T08:57:36+09:00",
+          "published_display": "2026-12-17 08:57",
+          "matched_keywords": [
+            "부동산"
+          ],
+          "importance_score": 76.9,
+          "cluster_count": 3,
+          "summary_lines": [
+            "금천구 럭키남서울아파트 49.75㎡ 5억 8천만원 거래… 최근 3년 신고가 [MAI부동산] 관련 주요 동향이 보도됐다.",
+            "MAI 부동산 2026년 12월 16일 국토부 실거래가 시스템에 신규 등록된 서울 금천구 시흥동 럭키남서울아파트 전용 49.75㎡가 5억 8,000만 원에 거래되며 동일 면적 기준 최근 3년 내 신고가를…"
+          ]
+        }
+      ]
+    },
+    "tech": {
+      "key": "tech",
+      "name": "기술",
+      "badge_label": "기술 · IT/AI",
+      "description": "인공지능(AI), 반도체, 로보틱스, 디지털트윈 및 스타트업 생태계",
+      "keywords": [
+        "AI",
+        "반도체",
+        "로봇",
+        "디지털트윈",
+        "스타트업"
+      ],
+      "articles": [
+        {
+          "rank": 1,
+          "title": "[국산 NPU 기반 AI CCTV 전환]공공 실전 뚫은 국산 NPU, 2030년 4만8000대 확산 시동",
+          "link": "https://www.etnews.com/20261217000247",
+          "source": "전자신문",
+          "category": "tech",
+          "category_name": "기술",
+          "published_at": "2026-12-17T17:00:00+09:00",
+          "published_display": "2026-12-17 17:00",
+          "matched_keywords": [
+            "AI",
+            "반도체"
+          ],
+          "importance_score": 92.6,
+          "cluster_count": 3,
+          "summary_lines": [
+            "정부 적극 지원에 힘입어 국산 신경망처리장치(NPU)가 대규모 공공 인공지능(AI) 관제 현장에 안착하며 자립 생태계 구축의 본궤도에 올랐다.",
+            "과학기술정보통신부는 공인 성능 인증과 공공 선도 레퍼런스 구축이라는 '투트랙' 지원 전략을 본격 가동해, 외산 그래픽처리장치(GPU) 중심으로 재편되던 공공 AI 전환(AX) 시장에서 국산 AI 반도체…"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "신한울 3·4호기 현장서 AI·로봇으로 사고대응 훈련",
+          "link": "https://www.yna.co.kr/view/AKR20261217170500003",
+          "source": "연합뉴스",
+          "category": "tech",
+          "category_name": "기술",
+          "published_at": "2026-12-17T17:35:33+09:00",
+          "published_display": "2026-12-17 17:35",
+          "matched_keywords": [
+            "AI",
+            "로봇"
+          ],
+          "importance_score": 87.5,
+          "cluster_count": 2,
+          "summary_lines": [
+            "연합뉴스 보도에 따르면 신한울 3·4호기 현장서 AI·로봇으로 사고대응 훈련 소식이 전해졌다.",
+            "'AI·로봇' 키워드와 직결된 최신 기술 동향으로 원문에서 세부 수치와 배경을 확인할 수 있다."
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "AI 서비스마다 최적 HBM 메모리 다르다…SK하이닉스, 성능 검증 플랫폼 공개",
+          "link": "https://www.donga.com/news/Economy/article/all/20261217/135221272/1",
+          "source": "동아일보",
+          "category": "tech",
+          "category_name": "기술",
+          "published_at": "2026-12-17T17:48:30+09:00",
+          "published_display": "2026-12-17 17:48",
+          "matched_keywords": [
+            "AI",
+            "반도체"
+          ],
+          "importance_score": 85.6,
+          "cluster_count": 2,
+          "summary_lines": [
+            "SK하이닉스가 차세대 고대역폭메모리(HBM)에 쓸 메모리 소자를 실제 인공지능(AI) 서버 성능을 기준으로 미리 평가하는 연구 플랫폼을 내놨다.",
+            "연구는 최정민 SK하이닉스 미주총괄 AI 시스템 리서치 팀장 연구팀과 쉬멍 유 조지아공대 교수가 연구팀이 이끌었다.대규모언어모델(LLM)이 답을 만들어 내는 디코딩 단계는 대표적인 메모리 병목 구간이다."
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "“반도체 수요 아직 탄탄”…코스피 2.26% 올라 5153 마감",
+          "link": "https://www.donga.com/news/Economy/article/all/20261217/135220267/1",
+          "source": "동아일보",
+          "category": "tech",
+          "category_name": "기술",
+          "published_at": "2026-12-17T16:48:00+09:00",
+          "published_display": "2026-12-17 16:48",
+          "matched_keywords": [
+            "AI",
+            "반도체"
+          ],
+          "importance_score": 85.0,
+          "cluster_count": 2,
+          "summary_lines": [
+            "인공지능(AI) 과잉 투자 논란은 다소 누그러졌지만, 우려가 완전히 가시진 않은 모습이다.이날 코스피는 전거래일보다 2.26% 오른 5,153.66에, 코스닥은 1.49% 오른 743.46으로 장을 마쳤다.",
+            "생성형 AI 기업 앤트로픽이 엔비디아 반도체를 사기 위해 약 170억 달러의 자금 조달을 추진하고 있다는 소식도 전해졌다."
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "“메모리값 79% 폭락해도 끄떡없다”…'AI 둠스데이' 버틸 1등 투자처는?",
+          "link": "https://www.etnews.com/20261217000466",
+          "source": "전자신문",
+          "category": "tech",
+          "category_name": "기술",
+          "published_at": "2026-12-17T17:11:56+09:00",
+          "published_display": "2026-12-17 17:11",
+          "matched_keywords": [
+            "AI",
+            "반도체"
+          ],
+          "importance_score": 84.9,
+          "cluster_count": 2,
+          "summary_lines": [
+            "인공지능(AI) 산업의 성장세를 낙관하던 월가의 분위기가 달라지면서 AI 시장이 급격히 위축되는 상황에서도 실적을 지켜낼 수 있는 기업들이 투자자들의 주목을 받고 있다.",
+            "16일(현지시간) 미국 투자은행 번스타인의 마크 뉴먼 애널리스트는 AI 관련 수요가 급감해 데이터센터 출하가 감소하고 메모리 가격이 최대 79% 폭락하는 상황을 가정해 주요 하드웨어 기업들의 위기…"
+          ]
+        }
+      ]
+    },
+    "economy": {
+      "key": "economy",
+      "name": "경제",
+      "badge_label": "경제 · 금융",
+      "description": "기준금리, 환율, 거시경제 지표, 투자 흐름 및 한국은행 통화정책",
+      "keywords": [
+        "금리",
+        "환율",
+        "거시경제",
+        "투자",
+        "한국은행"
+      ],
+      "articles": [
+        {
+          "rank": 1,
+          "title": "원/달러 환율, 이틀간 30원 급등 후 하락…1,344.8원",
+          "link": "https://www.yna.co.kr/view/AKR20261217153300002",
+          "source": "연합뉴스",
+          "category": "economy",
+          "category_name": "경제",
+          "published_at": "2026-12-17T16:22:58+09:00",
+          "published_display": "2026-12-17 16:22",
+          "matched_keywords": [
+            "환율",
+            "거시경제"
+          ],
+          "importance_score": 98.2,
+          "cluster_count": 14,
+          "summary_lines": [
+            "원/달러 환율, 이틀간 30원 급등 후 하락…1,344.8원 관련 주요 동향이 보도됐다.",
+            "지난 이틀간 약 30원 급등했던 원/달러 환율이 17일 3거래일 만에 하락 전환했다."
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "한국은행 “지방 이전 비용 최대 1조원… 조직 이기주의 아냐”",
+          "link": "https://www.chosun.com/economy/economy_general/2026/12/17/MIYTKY3CGE3TQMRYGBSTAOJYGU/",
+          "source": "조선일보",
+          "category": "economy",
+          "category_name": "경제",
+          "published_at": "2026-12-17T17:27:08+09:00",
+          "published_display": "2026-12-17 17:27",
+          "matched_keywords": [
+            "한국은행",
+            "투자",
+            "금리"
+          ],
+          "importance_score": 93.6,
+          "cluster_count": 4,
+          "summary_lines": [
+            "한국은행은 본점을 세종시로 이전할 경우 부지 매입·건설비와 IT 센터·금고 구축 등에 9600억~1조원이 소요될 것으로 추정된다고 17일 밝혔다.",
+            "한국은행은 IT 센터 구축을 위해서는 별도 건물을 설계하고 건설해야 해 추가 비용과 시간이 소요될 것이라고 주장했다."
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "201조원 미래기금 출범…주식에만 19조6000억원 투자한다",
+          "link": "https://www.mk.co.kr/news/economy/12236648",
+          "source": "매일경제",
+          "category": "economy",
+          "category_name": "경제",
+          "published_at": "2026-12-17T14:30:49+09:00",
+          "published_display": "2026-12-17 14:30",
+          "matched_keywords": [
+            "금리",
+            "투자"
+          ],
+          "importance_score": 92.1,
+          "cluster_count": 3,
+          "summary_lines": [
+            "201조원 미래기금 출범…주식에만 19조6000억원 투자한다 관련 주요 동향이 보도됐다.",
+            "초과세수 39조4000억원 추가 투입 여유자금 129조원 목표수익률 연 4.2% 국채 조달금리 전망치보다 0.1%p 높아 국민연금보다 채권 비중 높여 안정성 무게."
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "금리 상승에 대출이자 부담 ‘빨간불’…10월 연체율 10년來 최고",
+          "link": "https://www.donga.com/news/Economy/article/all/20261217/135217637/1",
+          "source": "동아일보",
+          "category": "economy",
+          "category_name": "경제",
+          "published_at": "2026-12-17T17:14:00+09:00",
+          "published_display": "2026-12-17 17:14",
+          "matched_keywords": [
+            "금리",
+            "한국은행"
+          ],
+          "importance_score": 85.1,
+          "cluster_count": 2,
+          "summary_lines": [
+            "경기 불황으로 고객이 줄어 매출은 지난해 60억 원대에서 올해 40억 원대로 줄어들 예정인데, 금리가 뛰어 이자 비용만 불어나고 있다.",
+            "내년에도 한국은행 기준금리 추가 인상이 예고된 가운데 국내 은행의 대출 연체율이 중소기업, 자영업자 대출을 중심으로 빠른 속도로 상승하고 있다."
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "달러 가치 21개월만에 최고치…장중 1356원까지 올라",
+          "link": "https://www.donga.com/news/Economy/article/all/20261217/135218802/1",
+          "source": "동아일보",
+          "category": "economy",
+          "category_name": "경제",
+          "published_at": "2026-12-17T16:36:00+09:00",
+          "published_display": "2026-12-17 16:36",
+          "matched_keywords": [
+            "금리",
+            "환율"
+          ],
+          "importance_score": 84.9,
+          "cluster_count": 2,
+          "summary_lines": [
+            "원-달러 환율은 개장 이후 상승 폭을 줄이며 1344원대에 마감했다.16일(현지 시간) 달러인덱스는 106.62로 전장보다 0.85% 상승했다.",
+            "여기에 미 연방준비제도(Fed·연준)의 긴축적인 통화정책이 더해지며 달러 강세가 강해진 것으로 풀이된다.17일 서울 외환시장에서 원-달러 환율은 주간 거래 종가 기준 1344.8원에 마감하며 전장보다…"
+          ]
+        }
+      ]
+    }
+  }
+}

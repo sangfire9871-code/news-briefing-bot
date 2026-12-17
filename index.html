@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>모닝 브리핑 | 2026년 12월 17일 (목)</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+  />
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --bg-elevated: #ffffff;
+      --bg-subtle: #eef1f5;
+      --text-primary: #111827;
+      --text-secondary: #4b5563;
+      --text-muted: #6b7280;
+      --border: #e5e7eb;
+      --border-hover: #cbd5e1;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.06);
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+
+      --cat-construction: #c2410c;
+      --cat-construction-bg: #fff7ed;
+      --cat-construction-border: #fed7aa;
+
+      --cat-tech: #4338ca;
+      --cat-tech-bg: #eef2ff;
+      --cat-tech-border: #c7d2fe;
+
+      --cat-economy: #047857;
+      --cat-economy-bg: #ecfdf5;
+      --cat-economy-border: #a7f3d0;
+
+      --radius-lg: 16px;
+      --radius-md: 12px;
+      --radius-pill: 999px;
+      --header-bg: rgba(246, 247, 249, 0.86);
+    }
+
+    [data-theme="dark"] {
+      --bg: #0b0f17;
+      --bg-elevated: #131a26;
+      --bg-subtle: #1b2434;
+      --text-primary: #f3f4f6;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --border: #232f44;
+      --border-hover: #364766;
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+      --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.4);
+      --accent: #60a5fa;
+      --accent-soft: rgba(59, 130, 246, 0.14);
+
+      --cat-construction: #fb923c;
+      --cat-construction-bg: rgba(251, 146, 60, 0.14);
+      --cat-construction-border: rgba(251, 146, 60, 0.3);
+
+      --cat-tech: #818cf8;
+      --cat-tech-bg: rgba(129, 140, 248, 0.14);
+      --cat-tech-border: rgba(129, 140, 248, 0.3);
+
+      --cat-economy: #34d399;
+      --cat-economy-bg: rgba(52, 211, 153, 0.14);
+      --cat-economy-border: rgba(52, 211, 153, 0.3);
+
+      --header-bg: rgba(11, 15, 23, 0.86);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont,
+        "Malgun Gothic", "Apple SD Gothic Neo", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text-primary);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      backdrop-filter: blur(12px);
+      background: var(--header-bg);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 55%, #0ea5e9 100%);
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 16px;
+      letter-spacing: -0.02em;
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.28);
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      line-height: 1.25;
+    }
+
+    .brand-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .live-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 12px;
+      border-radius: var(--radius-pill);
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      white-space: nowrap;
+    }
+
+    .live-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #10b981;
+      box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.18);
+    }
+
+    .theme-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      color: var(--text-primary);
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      font-size: 16px;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .theme-btn:hover {
+      border-color: var(--border-hover);
+      transform: translateY(-1px);
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+
+    /* Hero summary banner */
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 24px;
+    }
+
+    .hero-eyebrow {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .hero h1 {
+      font-size: clamp(24px, 3vw, 32px);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.2;
+      color: var(--text-primary);
+    }
+
+    .hero-desc {
+      margin-top: 8px;
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    .kpi-strip {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .kpi-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 10px 16px;
+      min-width: 108px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .kpi-label {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .kpi-value {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      margin-top: 2px;
+    }
+
+    /* Controls bar: tabs + search */
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 22px;
+      padding: 12px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .tab-btn {
+      appearance: none;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: 10px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.16s ease;
+    }
+
+    .tab-btn:hover {
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+    }
+
+    .tab-btn.active {
+      background: var(--text-primary);
+      color: var(--bg-elevated);
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.14);
+    }
+
+    .tab-count {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 1px 7px;
+      border-radius: var(--radius-pill);
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+    }
+
+    .tab-btn.active .tab-count {
+      background: rgba(255, 255, 255, 0.2);
+      color: inherit;
+    }
+
+    .search-box {
+      position: relative;
+      min-width: 240px;
+      flex: 0 1 300px;
+    }
+
+    .search-box input {
+      width: 100%;
+      padding: 9px 14px 9px 36px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 13.5px;
+      outline: none;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .search-box input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      font-size: 14px;
+      pointer-events: none;
+    }
+
+    /* Section header for "All" grouped or single tab */
+    .category-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 8px 0 16px;
+      padding: 0 2px;
+    }
+
+    .category-banner-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .category-banner-desc {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    /* Cards grid */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    @media (max-width: 860px) {
+      .cards-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .news-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 20px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+
+    .news-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--border-hover);
+    }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .card-badges {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .cat-badge {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: var(--radius-pill);
+      border: 1px solid transparent;
+    }
+
+    .cat-badge.construction {
+      color: var(--cat-construction);
+      background: var(--cat-construction-bg);
+      border-color: var(--cat-construction-border);
+    }
+
+    .cat-badge.tech {
+      color: var(--cat-tech);
+      background: var(--cat-tech-bg);
+      border-color: var(--cat-tech-border);
+    }
+
+    .cat-badge.economy {
+      color: var(--cat-economy);
+      background: var(--cat-economy-bg);
+      border-color: var(--cat-economy-border);
+    }
+
+    .rank-badge {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--text-muted);
+      background: var(--bg-subtle);
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
+
+    .score-pill {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .card-title-link {
+      text-decoration: none;
+      color: var(--text-primary);
+      font-size: 17px;
+      font-weight: 700;
+      line-height: 1.42;
+      letter-spacing: -0.02em;
+      transition: color 0.15s ease;
+      display: block;
+    }
+
+    .card-title-link:hover {
+      color: var(--accent);
+    }
+
+    .summary-box {
+      background: var(--bg);
+      border-radius: var(--radius-md);
+      padding: 13px 15px;
+      border-left: 3px solid var(--border-hover);
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .news-card[data-cat="construction"] .summary-box {
+      border-left-color: var(--cat-construction);
+    }
+
+    .news-card[data-cat="tech"] .summary-box {
+      border-left-color: var(--cat-tech);
+    }
+
+    .news-card[data-cat="economy"] .summary-box {
+      border-left-color: var(--cat-economy);
+    }
+
+    .summary-line {
+      font-size: 13.8px;
+      color: var(--text-secondary);
+      line-height: 1.56;
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+    }
+
+    .summary-bullet {
+      color: var(--text-muted);
+      font-weight: 700;
+      flex-shrink: 0;
+      line-height: 1.56;
+    }
+
+    .card-footer {
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .meta-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .source-name {
+      font-weight: 700;
+      color: var(--text-secondary);
+    }
+
+    .kw-chip {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+    }
+
+    .read-link {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--accent);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      white-space: nowrap;
+    }
+
+    .read-link:hover {
+      text-decoration: underline;
+    }
+
+    .empty-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 56px 20px;
+      background: var(--bg-elevated);
+      border: 1px dashed var(--border-hover);
+      border-radius: var(--radius-lg);
+      color: var(--text-muted);
+    }
+
+    .footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .archive-pills {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .archive-pill {
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .archive-pill:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark">MB</div>
+        <div>
+          <div class="brand-title">Morning News Briefing</div>
+          <div class="brand-sub">건설 · 기술(IT/AI) · 경제 데일리 모니터링 대시보드</div>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <div class="live-pill">
+          <span class="live-dot"></span>
+          <span id="updated-time">업데이트 확인 중</span>
+        </div>
+        <button class="theme-btn" id="theme-toggle" type="button" title="라이트/다크 모드 전환" aria-label="테마 전환">
+          🌙
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <div class="hero-eyebrow">Daily Executive Digest</div>
+        <h1 id="briefing-date">오늘의 핵심 브리핑</h1>
+        <p class="hero-desc" id="briefing-subtitle">
+          최근 24시간 이내 주요 언론사 및 구글 뉴스 RSS에서 선별한 분야별 핵심 TOP 5 뉴스입니다.
+        </p>
+      </div>
+      <div class="kpi-strip" id="kpi-strip"></div>
+    </section>
+
+    <section class="controls" aria-label="카테고리 필터 및 검색">
+      <div class="tabs" role="tablist" id="category-tabs"></div>
+      <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input
+          type="search"
+          id="search-input"
+          placeholder="제목, 요약, 키워드, 언론사 검색…"
+          aria-label="기사 검색"
+        />
+      </div>
+    </section>
+
+    <div class="category-banner" id="category-banner"></div>
+    <section class="cards-grid" id="cards-grid" aria-live="polite"></section>
+
+    <footer class="footer">
+      <div id="footer-meta"></div>
+      <div class="archive-pills" id="archive-pills"></div>
+    </footer>
+  </main>
+
+  <script id="briefing-data" type="application/json">{"generated_at": "2026-12-17T19:13:15.718394+09:00", "date_str": "2026-12-17", "display_date": "2026년 12월 17일 (목)", "updated_time": "19:13 KST", "max_age_hours": 24, "stats": {"feeds_total": 18, "feeds_ok": 18, "raw_entries": 1322, "skipped_history": 0, "skipped_old": 21, "selected_total": 15, "by_category": {"construction": 5, "tech": 5, "economy": 5}}, "feed_stats": [{"name": "매일경제 기업·경영", "count": 50, "status": "ok", "error": null}, {"name": "매일경제 헤드라인", "count": 50, "status": "ok", "error": null}, {"name": "매일경제 경제", "count": 50, "status": "ok", "error": null}, {"name": "연합뉴스 증권/마켓", "count": 120, "status": "ok", "error": null}, {"name": "매일경제 부동산", "count": 50, "status": "ok", "error": null}, {"name": "연합뉴스 산업", "count": 120, "status": "ok", "error": null}, {"name": "연합뉴스 경제", "count": 120, "status": "ok", "error": null}, {"name": "조선일보 경제", "count": 100, "status": "ok", "error": null}, {"name": "전자신문 속보", "count": 30, "status": "ok", "error": null}, {"name": "SBS 경제", "count": 29, "status": "ok", "error": null}, {"name": "동아일보 경제", "count": 50, "status": "ok", "error": null}, {"name": "전자신문 인기기사", "count": 30, "status": "ok", "error": null}, {"name": "Google 뉴스 (건설 #1)", "count": 100, "status": "ok", "error": null}, {"name": "Google 뉴스 (건설 #2)", "count": 100, "status": "ok", "error": null}, {"name": "Google 뉴스 (기술 #2)", "count": 61, "status": "ok", "error": null}, {"name": "Google 뉴스 (기술 #1)", "count": 100, "status": "ok", "error": null}, {"name": "Google 뉴스 (경제 #2)", "count": 62, "status": "ok", "error": null}, {"name": "Google 뉴스 (경제 #1)", "count": 100, "status": "ok", "error": null}], "categories": {"construction": {"key": "construction", "name": "건설", "badge_label": "건설 · 부동산", "description": "부동산 시장, 건설사 실적·수주, 스마트건설 및 인프라 동향", "keywords": ["부동산", "건설사", "수주", "스마트건설", "인프라"], "articles": [{"rank": 1, "title": "GS건설, 1조2088억원 규모 방배13구역 재건축 공사 수주", "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1TRUhNVGNBM0pwTDF1QU1ySmtMaFVpRDNPU3FMTVNMN2V2UExsZDVVcmpudU1hV0w5eGRGUVdYTkxCZEdlbkdnZUZ2QnBFWE9qUm5BWGJRVDJaN2x4X29tZUE3SXZsSnVDNmFTVk9PdmR1a2R4OFJHRldDWQ?oc=5", "source": "디지털투데이", "category": "construction", "category_name": "건설", "published_at": "2026-12-17T14:02:01+09:00", "published_display": "2026-12-17 14:02", "matched_keywords": ["부동산", "건설사", "수주"], "importance_score": 83.8, "cluster_count": 5, "summary_lines": ["디지털투데이 보도에 따르면 GS건설, 1조2088억원 규모 방배13구역 재건축 공사 수주 소식이 전해졌다.", "'부동산·건설사·수주' 키워드와 직결된 최신 건설 동향으로 원문에서 세부 수치와 배경을 확인할 수 있다."]}, {"rank": 2, "title": "익산시, '건설수주 활성화 평가' 전북도 우수기관 선정", "link": "https://www.yna.co.kr/view/AKR20261217123100055", "source": "연합뉴스", "category": "construction", "category_name": "건설", "published_at": "2026-12-17T14:37:34+09:00", "published_display": "2026-12-17 14:37", "matched_keywords": ["수주"], "importance_score": 81.4, "cluster_count": 5, "summary_lines": ["연합뉴스 보도에 따르면 익산시, '건설수주 활성화 평가' 전북도 우수기관 선정 소식이 전해졌다.", "'수주' 키워드와 직결된 최신 건설 동향으로 원문에서 세부 수치와 배경을 확인할 수 있다."]}, {"rank": 3, "title": "서울 아파트 매매가격 평균 0.10%↓…3주 연속 하락·낙폭 확대(종합)", "link": "https://www.yna.co.kr/view/AKR20261217092651003", "source": "연합뉴스", "category": "construction", "category_name": "건설", "published_at": "2026-12-17T15:49:54+09:00", "published_display": "2026-12-17 15:49", "matched_keywords": ["부동산"], "importance_score": 81.2, "cluster_count": 3, "summary_lines": ["연합뉴스 보도에 따르면 서울 아파트 매매가격 평균 0.10%↓…3주 연속 하락·낙폭 확대(종합) 소식이 전해졌다.", "'부동산' 키워드와 직결된 최신 건설 동향으로 원문에서 세부 수치와 배경을 확인할 수 있다."]}, {"rank": 4, "title": "LH 공공재건축 첫 사업인가 … 광진 중곡아파트 348가구로", "link": "https://www.mk.co.kr/news/society/12236831", "source": "매일경제", "category": "construction", "category_name": "건설", "published_at": "2026-12-17T16:59:46+09:00", "published_display": "2026-12-17 16:59", "matched_keywords": ["부동산"], "importance_score": 78.3, "cluster_count": 18, "summary_lines": ["한국토지주택공사(LH)가 추진하는 공공재건축 사업에서 첫 사업시행계획인가 사례가 나왔다.", "2021년 공공재건축 선도사업 후보지가 선정된 지 5년 만이다."]}, {"rank": 5, "title": "금천구 럭키남서울아파트 49.75㎡ 5억 8천만원 거래… 최근 3년 신고가 [MAI부동산]", "link": "https://www.mk.co.kr/news/realestate/12236340", "source": "매일경제", "category": "construction", "category_name": "건설", "published_at": "2026-12-17T08:57:36+09:00", "published_display": "2026-12-17 08:57", "matched_keywords": ["부동산"], "importance_score": 76.9, "cluster_count": 3, "summary_lines": ["금천구 럭키남서울아파트 49.75㎡ 5억 8천만원 거래… 최근 3년 신고가 [MAI부동산] 관련 주요 동향이 보도됐다.", "MAI 부동산 2026년 12월 16일 국토부 실거래가 시스템에 신규 등록된 서울 금천구 시흥동 럭키남서울아파트 전용 49.75㎡가 5억 8,000만 원에 거래되며 동일 면적 기준 최근 3년 내 신고가를…"]}]}, "tech": {"key": "tech", "name": "기술", "badge_label": "기술 · IT/AI", "description": "인공지능(AI), 반도체, 로보틱스, 디지털트윈 및 스타트업 생태계", "keywords": ["AI", "반도체", "로봇", "디지털트윈", "스타트업"], "articles": [{"rank": 1, "title": "[국산 NPU 기반 AI CCTV 전환]공공 실전 뚫은 국산 NPU, 2030년 4만8000대 확산 시동", "link": "https://www.etnews.com/20261217000247", "source": "전자신문", "category": "tech", "category_name": "기술", "published_at": "2026-12-17T17:00:00+09:00", "published_display": "2026-12-17 17:00", "matched_keywords": ["AI", "반도체"], "importance_score": 92.6, "cluster_count": 3, "summary_lines": ["정부 적극 지원에 힘입어 국산 신경망처리장치(NPU)가 대규모 공공 인공지능(AI) 관제 현장에 안착하며 자립 생태계 구축의 본궤도에 올랐다.", "과학기술정보통신부는 공인 성능 인증과 공공 선도 레퍼런스 구축이라는 '투트랙' 지원 전략을 본격 가동해, 외산 그래픽처리장치(GPU) 중심으로 재편되던 공공 AI 전환(AX) 시장에서 국산 AI 반도체…"]}, {"rank": 2, "title": "신한울 3·4호기 현장서 AI·로봇으로 사고대응 훈련", "link": "https://www.yna.co.kr/view/AKR20261217170500003", "source": "연합뉴스", "category": "tech", "category_name": "기술", "published_at": "2026-12-17T17:35:33+09:00", "published_display": "2026-12-17 17:35", "matched_keywords": ["AI", "로봇"], "importance_score": 87.5, "cluster_count": 2, "summary_lines": ["연합뉴스 보도에 따르면 신한울 3·4호기 현장서 AI·로봇으로 사고대응 훈련 소식이 전해졌다.", "'AI·로봇' 키워드와 직결된 최신 기술 동향으로 원문에서 세부 수치와 배경을 확인할 수 있다."]}, {"rank": 3, "title": "AI 서비스마다 최적 HBM 메모리 다르다…SK하이닉스, 성능 검증 플랫폼 공개", "link": "https://www.donga.com/news/Economy/article/all/20261217/135221272/1", "source": "동아일보", "category": "tech", "category_name": "기술", "published_at": "2026-12-17T17:48:30+09:00", "published_display": "2026-12-17 17:48", "matched_keywords": ["AI", "반도체"], "importance_score": 85.6, "cluster_count": 2, "summary_lines": ["SK하이닉스가 차세대 고대역폭메모리(HBM)에 쓸 메모리 소자를 실제 인공지능(AI) 서버 성능을 기준으로 미리 평가하는 연구 플랫폼을 내놨다.", "연구는 최정민 SK하이닉스 미주총괄 AI 시스템 리서치 팀장 연구팀과 쉬멍 유 조지아공대 교수가 연구팀이 이끌었다.대규모언어모델(LLM)이 답을 만들어 내는 디코딩 단계는 대표적인 메모리 병목 구간이다."]}, {"rank": 4, "title": "“반도체 수요 아직 탄탄”…코스피 2.26% 올라 5153 마감", "link": "https://www.donga.com/news/Economy/article/all/20261217/135220267/1", "source": "동아일보", "category": "tech", "category_name": "기술", "published_at": "2026-12-17T16:48:00+09:00", "published_display": "2026-12-17 16:48", "matched_keywords": ["AI", "반도체"], "importance_score": 85.0, "cluster_count": 2, "summary_lines": ["인공지능(AI) 과잉 투자 논란은 다소 누그러졌지만, 우려가 완전히 가시진 않은 모습이다.이날 코스피는 전거래일보다 2.26% 오른 5,153.66에, 코스닥은 1.49% 오른 743.46으로 장을 마쳤다.", "생성형 AI 기업 앤트로픽이 엔비디아 반도체를 사기 위해 약 170억 달러의 자금 조달을 추진하고 있다는 소식도 전해졌다."]}, {"rank": 5, "title": "“메모리값 79% 폭락해도 끄떡없다”…'AI 둠스데이' 버틸 1등 투자처는?", "link": "https://www.etnews.com/20261217000466", "source": "전자신문", "category": "tech", "category_name": "기술", "published_at": "2026-12-17T17:11:56+09:00", "published_display": "2026-12-17 17:11", "matched_keywords": ["AI", "반도체"], "importance_score": 84.9, "cluster_count": 2, "summary_lines": ["인공지능(AI) 산업의 성장세를 낙관하던 월가의 분위기가 달라지면서 AI 시장이 급격히 위축되는 상황에서도 실적을 지켜낼 수 있는 기업들이 투자자들의 주목을 받고 있다.", "16일(현지시간) 미국 투자은행 번스타인의 마크 뉴먼 애널리스트는 AI 관련 수요가 급감해 데이터센터 출하가 감소하고 메모리 가격이 최대 79% 폭락하는 상황을 가정해 주요 하드웨어 기업들의 위기…"]}]}, "economy": {"key": "economy", "name": "경제", "badge_label": "경제 · 금융", "description": "기준금리, 환율, 거시경제 지표, 투자 흐름 및 한국은행 통화정책", "keywords": ["금리", "환율", "거시경제", "투자", "한국은행"], "articles": [{"rank": 1, "title": "원/달러 환율, 이틀간 30원 급등 후 하락…1,344.8원", "link": "https://www.yna.co.kr/view/AKR20261217153300002", "source": "연합뉴스", "category": "economy", "category_name": "경제", "published_at": "2026-12-17T16:22:58+09:00", "published_display": "2026-12-17 16:22", "matched_keywords": ["환율", "거시경제"], "importance_score": 98.2, "cluster_count": 14, "summary_lines": ["원/달러 환율, 이틀간 30원 급등 후 하락…1,344.8원 관련 주요 동향이 보도됐다.", "지난 이틀간 약 30원 급등했던 원/달러 환율이 17일 3거래일 만에 하락 전환했다."]}, {"rank": 2, "title": "한국은행 “지방 이전 비용 최대 1조원… 조직 이기주의 아냐”", "link": "https://www.chosun.com/economy/economy_general/2026/12/17/MIYTKY3CGE3TQMRYGBSTAOJYGU/", "source": "조선일보", "category": "economy", "category_name": "경제", "published_at": "2026-12-17T17:27:08+09:00", "published_display": "2026-12-17 17:27", "matched_keywords": ["한국은행", "투자", "금리"], "importance_score": 93.6, "cluster_count": 4, "summary_lines": ["한국은행은 본점을 세종시로 이전할 경우 부지 매입·건설비와 IT 센터·금고 구축 등에 9600억~1조원이 소요될 것으로 추정된다고 17일 밝혔다.", "한국은행은 IT 센터 구축을 위해서는 별도 건물을 설계하고 건설해야 해 추가 비용과 시간이 소요될 것이라고 주장했다."]}, {"rank": 3, "title": "201조원 미래기금 출범…주식에만 19조6000억원 투자한다", "link": "https://www.mk.co.kr/news/economy/12236648", "source": "매일경제", "category": "economy", "category_name": "경제", "published_at": "2026-12-17T14:30:49+09:00", "published_display": "2026-12-17 14:30", "matched_keywords": ["금리", "투자"], "importance_score": 92.1, "cluster_count": 3, "summary_lines": ["201조원 미래기금 출범…주식에만 19조6000억원 투자한다 관련 주요 동향이 보도됐다.", "초과세수 39조4000억원 추가 투입 여유자금 129조원 목표수익률 연 4.2% 국채 조달금리 전망치보다 0.1%p 높아 국민연금보다 채권 비중 높여 안정성 무게."]}, {"rank": 4, "title": "금리 상승에 대출이자 부담 ‘빨간불’…10월 연체율 10년來 최고", "link": "https://www.donga.com/news/Economy/article/all/20261217/135217637/1", "source": "동아일보", "category": "economy", "category_name": "경제", "published_at": "2026-12-17T17:14:00+09:00", "published_display": "2026-12-17 17:14", "matched_keywords": ["금리", "한국은행"], "importance_score": 85.1, "cluster_count": 2, "summary_lines": ["경기 불황으로 고객이 줄어 매출은 지난해 60억 원대에서 올해 40억 원대로 줄어들 예정인데, 금리가 뛰어 이자 비용만 불어나고 있다.", "내년에도 한국은행 기준금리 추가 인상이 예고된 가운데 국내 은행의 대출 연체율이 중소기업, 자영업자 대출을 중심으로 빠른 속도로 상승하고 있다."]}, {"rank": 5, "title": "달러 가치 21개월만에 최고치…장중 1356원까지 올라", "link": "https://www.donga.com/news/Economy/article/all/20261217/135218802/1", "source": "동아일보", "category": "economy", "category_name": "경제", "published_at": "2026-12-17T16:36:00+09:00", "published_display": "2026-12-17 16:36", "matched_keywords": ["금리", "환율"], "importance_score": 84.9, "cluster_count": 2, "summary_lines": ["원-달러 환율은 개장 이후 상승 폭을 줄이며 1344원대에 마감했다.16일(현지 시간) 달러인덱스는 106.62로 전장보다 0.85% 상승했다.", "여기에 미 연방준비제도(Fed·연준)의 긴축적인 통화정책이 더해지며 달러 강세가 강해진 것으로 풀이된다.17일 서울 외환시장에서 원-달러 환율은 주간 거래 종가 기준 1344.8원에 마감하며 전장보다…"]}]}}, "archive_dates": ["2026-12-17"]}</script>
+  <script>
+    (function () {
+      const data = JSON.parse(document.getElementById("briefing-data").textContent);
+      const CATEGORY_ORDER = ["construction", "tech", "economy"];
+
+      let activeTab = "all";
+      let searchQuery = "";
+
+      // Theme persistence
+      const rootEl = document.documentElement;
+      const themeBtn = document.getElementById("theme-toggle");
+      const savedTheme = localStorage.getItem("briefing-theme");
+      if (savedTheme === "dark" || savedTheme === "light") {
+        rootEl.setAttribute("data-theme", savedTheme);
+      }
+      function syncThemeIcon() {
+        const isDark = rootEl.getAttribute("data-theme") === "dark";
+        themeBtn.textContent = isDark ? "☀️" : "🌙";
+      }
+      syncThemeIcon();
+      themeBtn.addEventListener("click", () => {
+        const next = rootEl.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        rootEl.setAttribute("data-theme", next);
+        localStorage.setItem("briefing-theme", next);
+        syncThemeIcon();
+      });
+
+      // Flatten all articles while preserving category order and rank
+      function getAllArticles() {
+        const list = [];
+        for (const key of CATEGORY_ORDER) {
+          const cat = data.categories[key];
+          if (!cat) continue;
+          for (const art of cat.articles || []) {
+            list.push(art);
+          }
+        }
+        return list;
+      }
+
+      function formatRelativeTime(isoStr, fallback) {
+        const dt = new Date(isoStr);
+        if (Number.isNaN(dt.getTime())) return fallback;
+        const diffMin = Math.max(1, Math.floor((Date.now() - dt.getTime()) / 60000));
+        if (diffMin < 60) return `${diffMin}분 전`;
+        const diffHr = Math.floor(diffMin / 60);
+        if (diffHr < 24) return `${diffHr}시간 전`;
+        return fallback;
+      }
+
+      function escapeHtml(str) {
+        return String(str || "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      // Header & KPIs
+      document.getElementById("briefing-date").textContent = `${data.display_date} 모닝 브리핑`;
+      document.getElementById("updated-time").textContent = `${data.date_str} · ${data.updated_time}`;
+      document.getElementById("briefing-subtitle").textContent =
+        `최근 ${data.max_age_hours}시간 내 발행된 기사 중 분야별 중요도 상위 5건(총 ${data.stats.selected_total}건)을 중복 제거 후 2줄 요약했습니다.`;
+
+      const kpiStrip = document.getElementById("kpi-strip");
+      const kpis = [
+        { label: "선별 기사", value: `${data.stats.selected_total}건` },
+        { label: "스캔 RSS", value: `${data.stats.feeds_ok}/${data.stats.feeds_total}` },
+        { label: "중복 차단", value: `${data.stats.skipped_history}건` },
+      ];
+      kpiStrip.innerHTML = kpis
+        .map(
+          (k) => `
+          <div class="kpi-card">
+            <div class="kpi-label">${escapeHtml(k.label)}</div>
+            <div class="kpi-value">${escapeHtml(k.value)}</div>
+          </div>`
+        )
+        .join("");
+
+      // Render Category Tabs
+      const tabsEl = document.getElementById("category-tabs");
+      const tabDefs = [
+        { key: "all", label: "전체", count: data.stats.selected_total },
+        ...CATEGORY_ORDER.map((k) => ({
+          key: k,
+          label: data.categories[k].name,
+          count: (data.categories[k].articles || []).length,
+        })),
+      ];
+
+      function renderTabs() {
+        tabsEl.innerHTML = tabDefs
+          .map(
+            (t) => `
+            <button
+              type="button"
+              role="tab"
+              aria-selected="${activeTab === t.key}"
+              class="tab-btn ${activeTab === t.key ? "active" : ""}"
+              data-tab="${t.key}"
+            >
+              <span>${escapeHtml(t.label)}</span>
+              <span class="tab-count">${t.count}</span>
+            </button>`
+          )
+          .join("");
+
+        tabsEl.querySelectorAll(".tab-btn").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            activeTab = btn.getAttribute("data-tab");
+            renderTabs();
+            renderCards();
+          });
+        });
+      }
+
+      // Render Cards
+      const bannerEl = document.getElementById("category-banner");
+      const gridEl = document.getElementById("cards-grid");
+
+      function renderCards() {
+        const baseArticles =
+          activeTab === "all"
+            ? getAllArticles()
+            : (data.categories[activeTab]?.articles || []);
+
+        const q = searchQuery.trim().toLowerCase();
+        const filtered = q
+          ? baseArticles.filter((art) => {
+              const haystack = [
+                art.title,
+                art.source,
+                art.category_name,
+                ...(art.matched_keywords || []),
+                ...(art.summary_lines || []),
+              ]
+                .join(" ")
+                .toLowerCase();
+              return haystack.includes(q);
+            })
+          : baseArticles;
+
+        if (activeTab === "all") {
+          bannerEl.innerHTML = `
+            <div class="category-banner-title">전체 분야 핵심 브리핑 (${filtered.length}건)</div>
+            <div class="category-banner-desc">건설 · 기술(IT/AI) · 경제 분야별 중요도 상위 기사</div>
+          `;
+        } else {
+          const cat = data.categories[activeTab];
+          bannerEl.innerHTML = `
+            <div class="category-banner-title">${escapeHtml(cat.badge_label)} (${filtered.length}건)</div>
+            <div class="category-banner-desc">${escapeHtml(cat.description)}</div>
+          `;
+        }
+
+        if (!filtered.length) {
+          gridEl.innerHTML = `
+            <div class="empty-state">
+              <p style="font-size:15px;font-weight:700;margin-bottom:6px;">표시할 기사가 없습니다</p>
+              <p style="font-size:13px;">검색어를 지우거나 다른 카테고리 탭을 선택해 보세요.</p>
+            </div>
+          `;
+          return;
+        }
+
+        gridEl.innerHTML = filtered
+          .map((art) => {
+            const relTime = formatRelativeTime(art.published_at, art.published_display);
+            const kwHtml = (art.matched_keywords || [])
+              .slice(0, 3)
+              .map((kw) => `<span class="kw-chip">#${escapeHtml(kw)}</span>`)
+              .join("");
+
+            const summaryHtml = (art.summary_lines || [])
+              .slice(0, 2)
+              .map(
+                (line) => `
+                <div class="summary-line">
+                  <span class="summary-bullet">•</span>
+                  <span>${escapeHtml(line)}</span>
+                </div>`
+              )
+              .join("");
+
+            return `
+              <article class="news-card" data-cat="${escapeHtml(art.category)}">
+                <div class="card-top">
+                  <div class="card-badges">
+                    <span class="cat-badge ${escapeHtml(art.category)}">${escapeHtml(art.category_name)}</span>
+                    <span class="rank-badge">TOP ${art.rank}</span>
+                  </div>
+                  <div class="score-pill" title="키워드·보도량·언론사·최신성 기반 중요도">
+                    중요도 ${escapeHtml(art.importance_score)} · ${escapeHtml(relTime)}
+                  </div>
+                </div>
+
+                <a
+                  class="card-title-link"
+                  href="${escapeHtml(art.link)}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  ${escapeHtml(art.title)}
+                </a>
+
+                <div class="summary-box">
+                  ${summaryHtml}
+                </div>
+
+                <div class="card-footer">
+                  <div class="meta-left">
+                    <span class="source-name">${escapeHtml(art.source)}</span>
+                    <span>·</span>
+                    <span>${escapeHtml(art.published_display)}</span>
+                    ${kwHtml}
+                  </div>
+                  <a
+                    class="read-link"
+                    href="${escapeHtml(art.link)}"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    원문 보기 ↗
+                  </a>
+                </div>
+              </article>
+            `;
+          })
+          .join("");
+      }
+
+      document.getElementById("search-input").addEventListener("input", (e) => {
+        searchQuery = e.target.value;
+        renderCards();
+      });
+
+      // Footer & archive links
+      document.getElementById("footer-meta").textContent =
+        `아카이브 저장 경로: reports/${data.date_str}.md · 중복 방지 저장소: history.json`;
+
+      const archiveEl = document.getElementById("archive-pills");
+      const archives = data.archive_dates || [];
+      if (archives.length) {
+        archiveEl.innerHTML =
+          `<span style="margin-right:4px;">마크다운 아카이브:</span>` +
+          archives
+            .map(
+              (d) =>
+                `<a class="archive-pill" href="reports/${escapeHtml(d)}.md" target="_blank" rel="noopener noreferrer">${escapeHtml(d)}</a>`
+            )
+            .join("");
+      }
+
+      renderTabs();
+      renderCards();
+    })();
+  </script>
+</body>
+</html>
